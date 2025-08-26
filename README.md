@@ -25,7 +25,7 @@
     </div>
     <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🧑‍💻 Contact me </h2> <br> 
-    <div align= "center"> <a href=https://instagram/zza._.se> <img src="https://img.shields.io/badge/Instagram-E4405F?style=plastic&logo=Instagram&logoColor=white&link=https://instagram/zza._.se"> </a>
+    <div align= "center"> <a href=https://www.instagram.com/zza._.se> <img src="https://img.shields.io/badge/Instagram-E4405F?style=plastic&logo=Instagram&logoColor=white&link=https://instagram/zza._.se"> </a>
          <a href=https://debonair-record-8f4.notion.site/Resume-2ea11e92266941daab0b4aea4d8e67b8?pvs=74> <img src="https://img.shields.io/badge/Notion-000000?style=plastic&logo=Notion&logoColor=white&link=https://debonair-record-8f4.notion.site/Resume-2ea11e92266941daab0b4aea4d8e67b8?pvs=74"> </a>
          <a href=mailto:sehoon9867@gmail.com> <img src="https://img.shields.io/badge/Gmail-EA4335?style=plastic&logo=Gmail&logoColor=white&link=mailto:sehoon9867@gmail.com"> </a>
           </div>  <br> 
