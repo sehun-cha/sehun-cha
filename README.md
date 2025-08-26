@@ -3,7 +3,7 @@
     </div>
     <div align= "center"> 
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> Blockchain Developer </h2>  
-    <div style="font-weight: 700; font-size: 15px; text-align: center; color: #282d33;"> core competencies</li><li> Experience in designing and developing and deploying various kinds of smart contracts, including Token, NFT, Staking, Swap, DAO, DID, etc</li><li> Experience utilizing Solana and Sui chains as well as EVM<li>based chains</li><li> Experience in developing essential servers, tools for interaction with blockchain</li><li> Good communication skills with planning, operation, and marketing groups </div> 
+    <div style="font-weight: 700; font-size: 15px; text-align: center; color: #282d33;"> core competencies</li><li> Experience in designing and developing and deploying various kinds of smart contracts, including Token, NFT, Staking, Swap, DAO, DID, etc</li><li> Experience utilizing Solana and Sui chains as well as EVM based chains</li><li> Experience in developing essential servers, tools for interaction with blockchain</li><li> Good communication skills with planning, operation, and marketing groups </div> 
     </div>
     <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🛠️ Tech Stacks </h2> <br> 
